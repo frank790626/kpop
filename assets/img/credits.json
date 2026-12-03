@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-03",
   "photos": {
     "aespa/giselle": {
       "src": "assets/img/aespa-giselle.jpg",
@@ -457,6 +457,61 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:QWER_Lee_Siyeon_(%EC%9D%B4%EC%8B%9C%EC%97%B0)_01.png"
+    },
+    "rescene/liv": {
+      "src": "assets/img/rescene-liv.jpg",
+      "file": "RESCENE Liv 261103 (2).jpg",
+      "article": "",
+      "articleUrl": "",
+      "artist": "Runtorescene",
+      "artistUrl": "",
+      "license": "CC BY 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:RESCENE_Liv_261103_(2).jpg"
+    },
+    "rescene/may": {
+      "src": "assets/img/rescene-may.jpg",
+      "file": "RESCENE May 261103.jpg",
+      "article": "",
+      "articleUrl": "",
+      "artist": "Runtorescene",
+      "artistUrl": "",
+      "license": "CC BY 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:RESCENE_May_261103.jpg"
+    },
+    "rescene/minami": {
+      "src": "assets/img/rescene-minami.jpg",
+      "file": "RESCENE Minami 261103.jpg",
+      "article": "",
+      "articleUrl": "",
+      "artist": "Runtorescene",
+      "artistUrl": "",
+      "license": "CC BY 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:RESCENE_Minami_261103.jpg"
+    },
+    "rescene/woni": {
+      "src": "assets/img/rescene-woni.jpg",
+      "file": "Woni of RESCENE at Incheon Airport, 12 August 2026.png",
+      "article": "",
+      "articleUrl": "",
+      "artist": "K-POPIT 케이팝잇",
+      "artistUrl": "",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Woni_of_RESCENE_at_Incheon_Airport,_12_August_2026.png"
+    },
+    "rescene/zena": {
+      "src": "assets/img/rescene-zena.jpg",
+      "file": "Zena of RESCENE at Incheon Airport, 12 August 2026.png",
+      "article": "",
+      "articleUrl": "",
+      "artist": "K-POPIT 케이팝잇",
+      "artistUrl": "",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zena_of_RESCENE_at_Incheon_Airport,_12_August_2026.png"
     },
     "taeyeon/taeyeon": {
       "src": "assets/img/taeyeon-taeyeon.jpg",
