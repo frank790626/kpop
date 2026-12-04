@@ -1,7 +1,17 @@
 {
   "groupId": "illit",
-  "updatedAt": "2026-10-30",
+  "updatedAt": "2026-12-04",
   "videos": [
+    {
+      "title": "체포하겠어 - 아일릿(ILLIT) [뮤직뱅크/Music Bank]",
+      "youtubeId": "wnP27wBrSs8",
+      "show": "KBS Kpop",
+      "kind": "KBS Kpop",
+      "date": "2026.12.04",
+      "badge": "",
+      "note": "",
+      "noEmbed": false
+    },
     {
       "title": "〈Magnetic〉＋〈Lucky Girl Syndrome〉舞台",
       "youtubeId": "MBCEOQK5Ass",
