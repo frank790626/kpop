@@ -250,7 +250,7 @@ async function findInCommonsCategory(group, member) {
     seen.add(title);
     const base = norm(title.replace(/^File:/, '').replace(/\.[^.]+$/, ''));
     if (!/\.(jpe?g|png|webp)$/i.test(title)) return false;
-    if (/\b(logo|group|members)\b/i.test(base)) return false;
+    if (/\b(logo|group|members|signature|autograph|tanda tangan)\b/i.test(base)) return false;
     if (searched && !groupRe.test(base)) return false;
     // 個人歌手的分類本身就是本人，分類裡的檔案都算（藝名太短，例如 IU，檔名比對不可靠）
     if (group.type === 'solo' && !searched) return true;
