@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "photos": {
     "aespa/giselle": {
       "src": "assets/img/aespa-giselle.jpg",
@@ -390,6 +390,50 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:IVE_An_Yujin_in_Marie_Claire_Korea_Feb_23,_2023.jpg"
+    },
+    "kiss-of-life/belle": {
+      "src": "assets/img/kiss-of-life-belle.jpg",
+      "file": "Belle_kiof.png",
+      "article": "Belle (singer)",
+      "articleUrl": "https://en.wikipedia.org/wiki/Belle_(singer)",
+      "artist": "Marie Claire Korea",
+      "artistUrl": "",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Belle_kiof.png"
+    },
+    "kiss-of-life/haneul": {
+      "src": "assets/img/kiss-of-life-haneul.jpg",
+      "file": "20250224 KISS OF LIFE Utrecht concert 16 Haneul.jpg",
+      "article": "",
+      "articleUrl": "",
+      "artist": "Robbie Klinkenberg",
+      "artistUrl": "",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20250224_KISS_OF_LIFE_Utrecht_concert_16_Haneul.jpg"
+    },
+    "kiss-of-life/julie": {
+      "src": "assets/img/kiss-of-life-julie.jpg",
+      "file": "KISS OF LIFE (키스오브라이프) Julie at MMA 2023.png",
+      "article": "",
+      "articleUrl": "",
+      "artist": "www.youtube.com",
+      "artistUrl": "https://www.youtube.com/channel/UCY9QGuU9mBLBp_OCRNKeVSw",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:KISS_OF_LIFE_(%ED%82%A4%EC%8A%A4%EC%98%A4%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%94%84)_Julie_at_MMA_2023.png"
+    },
+    "kiss-of-life/natty": {
+      "src": "assets/img/kiss-of-life-natty.jpg",
+      "file": "KISS_OF_LIFE_NATTY_Gucci_photo_call.jpg",
+      "article": "Natty (Thai singer)",
+      "articleUrl": "https://en.wikipedia.org/wiki/Natty_(Thai_singer)",
+      "artist": "Ten Asia",
+      "artistUrl": "",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:KISS_OF_LIFE_NATTY_Gucci_photo_call.jpg"
     },
     "lesserafim/chaewon": {
       "src": "assets/img/lesserafim-chaewon.jpg",
