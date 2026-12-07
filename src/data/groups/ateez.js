@@ -1,6 +1,6 @@
 /**
  * ATEEZ 資料檔
- * 整理時間：2026-09（資料來自公開報導與官方社群，若官方有更新請直接修改本檔）
+ * 整理時間：2026-12（資料來自公開報導與官方社群，若官方有更新請直接修改本檔）
  * 欄位說明請見 src/data/groups/_template.js
  */
 export default {
@@ -24,7 +24,7 @@ export default {
   intro: [
     'ATEEZ（에이티즈）是 KQ Entertainment 推出的八人男團，團名是 "A TEEnager Z" 的縮寫，意思是「從 A 到 Z，包含所有青春的樣貌」。2018 年 10 月 24 日出道，以「海盜」世界觀與高強度的表演打響名號。',
     '〈WONDERLAND〉、〈BOUNCY (K-HOT CHILLI PEPPERS)〉、〈WORK〉、〈Ice On My Teeth〉等歌曲讓他們在海外人氣飆升，多次拿下美國 Billboard 200 專輯榜冠軍，也站上 Coachella 舞台，是第四代男團中全球巡演最強的團體之一。',
-    '2026 年接連發行《GOLDEN HOUR : Part.4》（主打〈Adrenaline〉）與 6 月的《GOLDEN HOUR : Part.5》（主打〈BAD〉）；《GOLDEN HOUR : Part.6》預定 11 月 13 日發行。'
+    '2026 年接連發行《GOLDEN HOUR : Part.4》（主打〈Adrenaline〉）、6 月的《GOLDEN HOUR : Part.5》（主打〈BAD〉），以及 11 月 13 日的《GOLDEN HOUR : Part.6》（先行曲〈Drip〉、主打〈UP〉）。'
   ],
 
   facts: [
@@ -89,7 +89,9 @@ export default {
     { title: 'Ice On My Teeth', youtubeId: '5OflOlcHLb8', date: '2024.11.15', kind: 'M/V', note: '' },
     { title: 'Lemon Drop', youtubeId: 'H4H99b1CjPU', date: '2025.06.13', kind: 'M/V', note: '' },
     { title: 'Adrenaline', youtubeId: 'vqkfEUqjl6Y', date: '2026.02.06', kind: 'M/V', note: '' },
-    { title: 'BAD', youtubeId: '-q_S27LbNKU', date: '2026.06.26', kind: 'M/V', note: '' }
+    { title: 'BAD', youtubeId: '-q_S27LbNKU', date: '2026.06.26', kind: 'M/V', note: '' },
+    { title: 'Drip', youtubeId: 'iqQWCYMlMw0', date: '2026.10.23', kind: '先行曲 M/V', note: '《GOLDEN HOUR : Part.6》先行曲。' },
+    { title: 'UP', youtubeId: 'SGovymtCzvA', date: '2026.11.13', kind: '迷你十五輯主打 M/V', note: '《GOLDEN HOUR : Part.6》主打歌。' }
   ],
 
   variety: [
@@ -114,6 +116,7 @@ export default {
     { date: '2024.11.15', title: 'GOLDEN HOUR : Part.2', type: '迷你十一輯', note: '主打〈Ice On My Teeth〉', youtubeId: '5OflOlcHLb8' },
     { date: '2025.06.13', title: 'GOLDEN HOUR : Part.3', type: '迷你十二輯', note: '主打〈Lemon Drop〉', youtubeId: 'H4H99b1CjPU' },
     { date: '2026.02.06', title: 'GOLDEN HOUR : Part.4', type: '迷你十三輯', note: '主打〈Adrenaline〉', youtubeId: 'vqkfEUqjl6Y' },
-    { date: '2026.06.26', title: 'GOLDEN HOUR : Part.5', type: '迷你十四輯', note: '主打〈BAD〉', youtubeId: '-q_S27LbNKU' }
+    { date: '2026.06.26', title: 'GOLDEN HOUR : Part.5', type: '迷你十四輯', note: '主打〈BAD〉', youtubeId: '-q_S27LbNKU' },
+    { date: '2026.11.13', title: 'GOLDEN HOUR : Part.6', type: '迷你十五輯', note: '主打〈UP〉，先行曲〈Drip〉', youtubeId: 'SGovymtCzvA' }
   ]
 };

@@ -1,6 +1,6 @@
 {
   "groupId": "aespa",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-07",
   "videos": [
     {
       "title": "Supernova",
@@ -80,6 +80,15 @@
       "date": "2025.06.27",
       "kind": "單曲 M/V",
       "note": "",
+      "noEmbed": false,
+      "show": "SMTOWN"
+    },
+    {
+      "title": "KISS N TELL",
+      "youtubeId": "inxzQt78lOk",
+      "date": "2026.07.24",
+      "kind": "日語迷你一輯主打 M/V",
+      "note": "首張日語迷你專輯同名主打，11 月另推出英文版。",
       "noEmbed": false,
       "show": "SMTOWN"
     }

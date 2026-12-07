@@ -1,6 +1,6 @@
 /**
  * aespa 資料檔
- * 整理時間：2026-09（資料來自公開報導與官方社群，若官方有更新請直接修改本檔）
+ * 整理時間：2026-12（資料來自公開報導與官方社群，若官方有更新請直接修改本檔）
  * 欄位說明請見 src/data/groups/_template.js
  */
 export default {
@@ -20,7 +20,7 @@ export default {
   intro: [
     'aespa（에스파）是 SM Entertainment 於 2020 年推出的四人女團，團名由代表虛擬化身的「æ」與意為「兩面」的 aspect 組合而成，每位成員都有一位對應的虛擬分身 ae，構成貫穿作品的世界觀。',
     '2020 年 11 月 17 日以〈Black Mamba〉出道，隔年〈Next Level〉與〈Savage〉成為現象級熱曲；2024 年〈Supernova〉、〈Armageddon〉、〈Whiplash〉連續大獲成功，鞏固頂級女團地位。',
-    '2026 年 5 月 29 日發行第二張正規專輯《LEMONADE》，先行曲〈WDA (Whole Different Animal)〉找來 BIGBANG 的 G-DRAGON 合作。'
+    '2026 年 5 月 29 日發行第二張正規專輯《LEMONADE》，先行曲〈WDA (Whole Different Animal)〉找來 BIGBANG 的 G-DRAGON 合作；7 月 24 日發行首張日語迷你專輯《KISS N TELL》，11 月 13 日與傳奇歌手 Eartha Kitt 原音跨時空合唱聖誕單曲〈Santa Baby〉，並於 11 月 27 日推出〈KISS N TELL〉英文版。'
   ],
 
   facts: [
@@ -99,7 +99,8 @@ export default {
     { title: 'Black Mamba', youtubeId: 'i0_gM5bifeo', date: '2020.11.17', kind: '出道曲 M/V', note: '出道曲，aespa 世界觀的起點。' },
     { title: 'WDA (Whole Different Animal) feat. G-DRAGON', youtubeId: 'iTJSbJtS8MU', date: '2026.05.11', kind: '正規二輯先行曲 M/V', note: '與 BIGBANG G-DRAGON 合作。' },
     { title: 'LEMONADE', youtubeId: '83C3TZ4Zm_o', date: '2026.05.29', kind: '正規二輯主打 M/V', note: '' },
-    { title: 'Dirty Work', youtubeId: 'M2WTUoy4y6E', date: '2025.06.27', kind: '單曲 M/V', note: '' }
+    { title: 'Dirty Work', youtubeId: 'M2WTUoy4y6E', date: '2025.06.27', kind: '單曲 M/V', note: '' },
+    { title: 'KISS N TELL', youtubeId: 'inxzQt78lOk', date: '2026.07.24', kind: '日語迷你一輯主打 M/V', note: '首張日語迷你專輯同名主打，11 月另推出英文版。' }
   ],
 
   variety: [
@@ -137,6 +138,8 @@ export default {
     { date: '2024.05.27', title: 'Armageddon', type: '正規一輯', note: '主打〈Armageddon〉，先行曲〈Supernova〉', youtubeId: 'nFYwcndNuOY' },
     { date: '2024.10.21', title: 'Whiplash', type: '迷你五輯', note: '主打〈Whiplash〉', youtubeId: 'jWQx2f-CErU' },
     { date: '2025.09.05', title: 'Rich Man', type: '迷你六輯', note: '主打〈Rich Man〉' },
-    { date: '2026.05.29', title: 'LEMONADE', type: '正規二輯', note: '主打〈LEMONADE〉，先行曲〈WDA〉feat. G-DRAGON', youtubeId: '83C3TZ4Zm_o' }
+    { date: '2026.05.29', title: 'LEMONADE', type: '正規二輯', note: '主打〈LEMONADE〉，先行曲〈WDA〉feat. G-DRAGON', youtubeId: '83C3TZ4Zm_o' },
+    { date: '2026.07.24', title: 'KISS N TELL', type: '日語迷你一輯', note: '首張日語迷你專輯，主打〈KISS N TELL〉（11.27 推出英文版）', youtubeId: 'inxzQt78lOk' },
+    { date: '2026.11.13', title: 'Santa Baby', type: '合作單曲', note: '與 Eartha Kitt 原音跨時空合唱的聖誕單曲' }
   ]
 };

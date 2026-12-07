@@ -1,6 +1,6 @@
 /**
  * ILLIT 資料檔
- * 整理時間：2026-09（資料來自公開報導與官方社群，若官方有更新請直接修改本檔）
+ * 整理時間：2026-12（資料來自公開報導與官方社群，若官方有更新請直接修改本檔）
  * 欄位說明請見 src/data/groups/_template.js
  */
 export default {
@@ -20,7 +20,7 @@ export default {
   intro: [
     'ILLIT（아일릿）是 HYBE 旗下 BELIFT LAB 於 2024 年推出的五人女團，成員由選秀節目《R U Next?》選出，團名結合 "I WILL" 與 "IT"，意思是「我會成為那個 IT」。',
     '2024 年 3 月 25 日以《SUPER REAL ME》出道，主打歌〈Magnetic〉憑藉輕盈的 easy listening 曲風迅速走紅，成為出道即衝上國際排行榜的話題新人。',
-    '之後〈Cherish (My Love)〉、〈Tick-Tack〉、〈Do the Dance〉、〈jellyous〉延續清新路線；2026 年 4 月的迷你四輯《Mamihlapinatapai》以〈It’s Me〉轉向電子曲風，第五張迷你專輯《BREAK EVEN》預定 2026 年 10 月 26 日發行，主打歌〈체포하겠어（You’re Under Arrest）〉（MOKA 暫停活動未參與）。'
+    '之後〈Cherish (My Love)〉、〈Tick-Tack〉、〈Do the Dance〉、〈jellyous〉延續清新路線；2026 年 4 月的迷你四輯《Mamihlapinatapai》以〈It’s Me〉轉向電子曲風，10 月 26 日發行第五張迷你專輯《BREAK EVEN》，主打歌〈체포하겠어（You’re Under Arrest）〉（MOKA 暫停活動未參與）。'
   ],
 
   facts: [
@@ -111,7 +111,8 @@ export default {
     { title: 'jellyous', youtubeId: 'GkG60kISnfc', date: '2025.07.07', kind: '迷你三輯收錄曲 M/V', note: '《Bomb》專輯收錄曲。' },
     { title: 'NOT CUTE ANYMORE', youtubeId: 'x_RYZsOfpKY', date: '2025.11.24', kind: '單曲專輯主打 M/V', note: '' },
     { title: 'It’s Me', youtubeId: 'bMhDJ0S0OBA', date: '2026.04.30', kind: '迷你四輯主打 M/V', note: '轉向電子曲風的轉型之作。' },
-    { title: 'I Got Your Back (Feat. JISOO, MOMOKA of HANA)', youtubeId: '_Pk6xfju3l0', date: '2026.07.26', kind: '日本單曲 M/V', note: '第二張日本單曲。' }
+    { title: 'I Got Your Back (Feat. JISOO, MOMOKA of HANA)', youtubeId: '_Pk6xfju3l0', date: '2026.07.26', kind: '日本單曲 M/V', note: '第二張日本單曲。' },
+    { title: '체포하겠어 (You’re Under Arrest)', youtubeId: 'V2V9-9VhYJo', date: '2026.10.26', kind: '迷你五輯主打 M/V', note: '《BREAK EVEN》主打歌（MOKA 暫停活動未參與）。' }
   ],
 
   variety: [
@@ -157,6 +158,7 @@ export default {
     { date: '2025.06.16', title: 'Bomb', type: '迷你三輯', note: '主打〈Do the Dance〉，收錄〈jellyous〉', youtubeId: 'GkG60kISnfc' },
     { date: '2025.11.24', title: 'Not Cute Anymore', type: '單曲專輯', note: '主打〈NOT CUTE ANYMORE〉', youtubeId: 'x_RYZsOfpKY' },
     { date: '2026.04.30', title: 'Mamihlapinatapai', type: '迷你四輯', note: '主打〈It’s Me〉', youtubeId: 'bMhDJ0S0OBA' },
-    { date: '2026.07.26', title: 'I Got Your Back', type: '日本單曲二輯', note: '與 JISOO、MOMOKA (HANA) 合作', youtubeId: '_Pk6xfju3l0' }
+    { date: '2026.07.26', title: 'I Got Your Back', type: '日本單曲二輯', note: '與 JISOO、MOMOKA (HANA) 合作', youtubeId: '_Pk6xfju3l0' },
+    { date: '2026.10.26', title: 'BREAK EVEN', type: '迷你五輯', note: '主打〈체포하겠어 (You’re Under Arrest)〉（MOKA 暫停活動未參與）', youtubeId: 'V2V9-9VhYJo' }
   ]
 };

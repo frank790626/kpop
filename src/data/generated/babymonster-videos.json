@@ -1,6 +1,6 @@
 {
   "groupId": "babymonster",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-07",
   "videos": [
     {
       "title": "SHEESH",
@@ -88,6 +88,16 @@
       "date": "2026.06.08",
       "kind": "數位單曲 M/V",
       "note": "MV 已突破 1 億觀看。",
+      "noEmbed": false,
+      "show": "BABYMONSTER"
+    },
+    {
+      "title": "DESERVE",
+      "youtubeId": "oC6brLXQe4I",
+      "date": "2026.10.23",
+      "kind": "數位單曲 M/V",
+      "badge": "破 1 億觀看",
+      "note": "第六張數位單曲，流行抒情曲風，上線不到兩週即破億。",
       "noEmbed": false,
       "show": "BABYMONSTER"
     }
