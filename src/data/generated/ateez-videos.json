@@ -1,27 +1,7 @@
 {
   "groupId": "ateez",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-07",
   "videos": [
-    {
-      "title": "UP",
-      "youtubeId": "SGovymtCzvA",
-      "date": "2026.11.13",
-      "kind": "M/V",
-      "badge": "",
-      "note": "",
-      "noEmbed": false,
-      "show": "KQ ENTERTAINMENT"
-    },
-    {
-      "title": "Drip",
-      "youtubeId": "iqQWCYMlMw0",
-      "date": "2026.10.23",
-      "kind": "M/V",
-      "badge": "",
-      "note": "",
-      "noEmbed": false,
-      "show": "KQ ENTERTAINMENT"
-    },
     {
       "title": "ENOuGH",
       "youtubeId": "Q53TqpuiCqU",
@@ -92,6 +72,24 @@
       "date": "2026.06.26",
       "kind": "M/V",
       "note": "",
+      "noEmbed": false,
+      "show": "KQ ENTERTAINMENT"
+    },
+    {
+      "title": "Drip",
+      "youtubeId": "iqQWCYMlMw0",
+      "date": "2026.10.23",
+      "kind": "先行曲 M/V",
+      "note": "《GOLDEN HOUR : Part.6》先行曲。",
+      "noEmbed": false,
+      "show": "KQ ENTERTAINMENT"
+    },
+    {
+      "title": "UP",
+      "youtubeId": "SGovymtCzvA",
+      "date": "2026.11.13",
+      "kind": "迷你十五輯主打 M/V",
+      "note": "《GOLDEN HOUR : Part.6》主打歌。",
       "noEmbed": false,
       "show": "KQ ENTERTAINMENT"
     }

@@ -1,6 +1,6 @@
 {
   "groupId": "illit",
-  "updatedAt": "2026-09-23",
+  "updatedAt": "2026-12-07",
   "videos": [
     {
       "title": "Magnetic",
@@ -71,6 +71,15 @@
       "date": "2026.07.26",
       "kind": "日本單曲 M/V",
       "note": "第二張日本單曲。",
+      "noEmbed": false,
+      "show": "HYBE LABELS"
+    },
+    {
+      "title": "체포하겠어 (You’re Under Arrest)",
+      "youtubeId": "V2V9-9VhYJo",
+      "date": "2026.10.26",
+      "kind": "迷你五輯主打 M/V",
+      "note": "《BREAK EVEN》主打歌（MOKA 暫停活動未參與）。",
       "noEmbed": false,
       "show": "HYBE LABELS"
     }

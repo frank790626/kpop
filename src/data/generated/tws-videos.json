@@ -1,6 +1,6 @@
 {
   "groupId": "tws",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-07",
   "videos": [
     {
       "title": "첫 만남은 계획대로 되지 않아 (plot twist)",
@@ -44,6 +44,15 @@
       "date": "2026.04.27",
       "kind": "迷你五輯主打 M/V",
       "note": "《NO TRAGEDY》主打歌。",
+      "noEmbed": false,
+      "show": "HYBE LABELS"
+    },
+    {
+      "title": "내 이름을 불러줘 (Call My Name)",
+      "youtubeId": "3MPUCncZBR0",
+      "date": "2026.11.02",
+      "kind": "單曲二輯主打 M/V",
+      "note": "《TO US》主打歌。",
       "noEmbed": false,
       "show": "HYBE LABELS"
     }

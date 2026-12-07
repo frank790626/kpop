@@ -1,6 +1,6 @@
 /**
  * TWS 資料檔
- * 整理時間：2026-09（資料來自公開報導與官方社群，若官方有更新請直接修改本檔）
+ * 整理時間：2026-12（資料來自公開報導與官方社群，若官方有更新請直接修改本檔）
  * 欄位說明請見 src/data/groups/_template.js
  */
 export default {
@@ -21,7 +21,7 @@ export default {
   intro: [
     'TWS（투어스）是 HYBE 旗下 PLEDIS Entertainment 繼 SEVENTEEN 之後推出的男團，團名是 "TWENTY FOUR SEVEN WITH US" 的縮寫，意思是一天 24 小時、一週 7 天都和粉絲在一起。',
     '2024 年 1 月 22 日以《Sparkling Blue》出道，主打歌〈첫 만남은 계획대로 되지 않아（plot twist）〉以清爽的「少年感」一炮而紅，拿下多項年度新人獎；粉絲名「42」唸作「사이（SAI）」，同時代表 24/7 與韓文的「關係」。',
-    '之後〈내가 S면 넌 나의 N이 되어줘〉、〈마지막 축제〉、〈마음 따라 뛰는 건 멋지지 않아?〉延續清新路線；2026 年 4 月 27 日發行迷你五輯《NO TRAGEDY》，主打歌〈널 따라가（You, You）〉，發行 4 天就成為百萬銷量專輯；11 月 2 日將發行第二張單曲專輯《TO US》。'
+    '之後〈내가 S면 넌 나의 N이 되어줘〉、〈마지막 축제〉、〈마음 따라 뛰는 건 멋지지 않아?〉延續清新路線；2026 年 4 月 27 日發行迷你五輯《NO TRAGEDY》，主打歌〈널 따라가（You, You）〉，發行 4 天就成為百萬銷量專輯；11 月 2 日發行第二張單曲專輯《TO US》，主打歌〈내 이름을 불러줘（Call My Name）〉。'
   ],
 
   facts: [
@@ -112,7 +112,8 @@ export default {
     { title: '내가 S면 넌 나의 N이 되어줘', youtubeId: 'NRgZuuwD2WY', date: '2024.06.24', kind: '迷你二輯主打 M/V', note: '《SUMMER BEAT!》主打歌。' },
     { title: '마지막 축제 (Last Festival)', youtubeId: '-XHCYeCGlgw', date: '2024.11.25', kind: '單曲一輯主打 M/V', note: '' },
     { title: '마음 따라 뛰는 건 멋지지 않아? (Countdown!)', youtubeId: 'Csaj3X6PKxY', date: '2025.04.21', kind: '迷你三輯主打 M/V', note: '《TRY WITH US》主打歌。' },
-    { title: '널 따라가 (You, You)', youtubeId: 'MiO16KlMPaU', date: '2026.04.27', kind: '迷你五輯主打 M/V', note: '《NO TRAGEDY》主打歌。' }
+    { title: '널 따라가 (You, You)', youtubeId: 'MiO16KlMPaU', date: '2026.04.27', kind: '迷你五輯主打 M/V', note: '《NO TRAGEDY》主打歌。' },
+    { title: '내 이름을 불러줘 (Call My Name)', youtubeId: '3MPUCncZBR0', date: '2026.11.02', kind: '單曲二輯主打 M/V', note: '《TO US》主打歌。' }
   ],
 
   variety: [
@@ -136,6 +137,7 @@ export default {
     { date: '2024.06.24', title: 'SUMMER BEAT!', type: '迷你二輯', note: '主打〈내가 S면 넌 나의 N이 되어줘〉', youtubeId: 'NRgZuuwD2WY' },
     { date: '2024.11.25', title: 'Last Bell', type: '單曲一輯', note: '主打〈마지막 축제〉', youtubeId: '-XHCYeCGlgw' },
     { date: '2025.04.21', title: 'TRY WITH US', type: '迷你三輯', note: '主打〈마음 따라 뛰는 건 멋지지 않아?〉', youtubeId: 'Csaj3X6PKxY' },
-    { date: '2026.04.27', title: 'NO TRAGEDY', type: '迷你五輯', note: '主打〈널 따라가 (You, You)〉', youtubeId: 'MiO16KlMPaU' }
+    { date: '2026.04.27', title: 'NO TRAGEDY', type: '迷你五輯', note: '主打〈널 따라가 (You, You)〉', youtubeId: 'MiO16KlMPaU' },
+    { date: '2026.11.02', title: 'TO US', type: '單曲二輯', note: '主打〈내 이름을 불러줘 (Call My Name)〉', youtubeId: '3MPUCncZBR0' }
   ]
 };

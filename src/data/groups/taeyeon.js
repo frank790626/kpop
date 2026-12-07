@@ -1,6 +1,6 @@
 /**
  * 太妍 TAEYEON 資料檔（個人歌手，少女時代隊長）
- * 整理時間：2026-09（資料來自公開報導與官方社群，若官方有更新請直接修改本檔）
+ * 整理時間：2026-12（資料來自公開報導與官方社群，若官方有更新請直接修改本檔）
  * 欄位說明請見 src/data/groups/_template.js
  */
 export default {
@@ -25,7 +25,7 @@ export default {
   intro: [
     '太妍（태연，本名金泰耎）是少女時代的隊長兼主唱，2007 年隨團出道；2015 年 10 月以迷你專輯《I》個人出道，主打〈I (feat. Verbal Jint)〉一推出就橫掃各大音源榜。',
     '清亮又有穿透力的嗓音是她的招牌，〈Rain〉、〈Fine〉、〈四季 (Four Seasons)〉、〈INVU〉等歌曲長年霸榜，被譽為韓國最具代表性的女 Solo 歌手之一。也曾是 tvN《驚人的星期六》固定班底，綜藝感一樣出色。',
-    '2025 年 12 月發行個人出道十週年精選輯《Panorama : The Best of TAEYEON》；2026 年 6 月翻唱日本創作歌手 tuki. 的〈晚餐歌〉推出韓文版〈만찬가〉，發行當天就打進 Melon TOP 100。SM 也公布第四張正規專輯預定 2026 年第四季推出。'
+    '2025 年 12 月發行個人出道十週年精選輯《Panorama : The Best of TAEYEON》；2026 年 6 月翻唱日本創作歌手 tuki. 的〈晚餐歌〉推出韓文版〈만찬가〉，發行當天就打進 Melon TOP 100；11 月 30 日發行第四張正規專輯《Unspecial》，以同名 R&B 主打歌回歸。'
   ],
 
   facts: [
@@ -66,7 +66,8 @@ export default {
     { title: 'To. X', youtubeId: '5_n6t9G2TUQ', date: '2023.11.27', kind: '迷你五輯主打 M/V', note: '' },
     { title: 'Letter To Myself', youtubeId: 'wqN1vLPX-no', date: '2024.11.18', kind: '迷你六輯主打 M/V', note: '' },
     { title: '인사 (Panorama)', youtubeId: 'xGhaNqnjgr4', date: '2025.12.01', kind: '精選輯主打 M/V', note: 'Solo 出道十週年精選輯新歌。' },
-    { title: '만찬가 (晩餐歌)', youtubeId: 'VVO05mYGFY8', date: '2026.06.29', kind: '翻唱單曲 M/V', note: 'tuki.〈晚餐歌〉韓文版，J-POP REMAKE 第一彈。' }
+    { title: '만찬가 (晩餐歌)', youtubeId: 'VVO05mYGFY8', date: '2026.06.29', kind: '翻唱單曲 M/V', note: 'tuki.〈晚餐歌〉韓文版，J-POP REMAKE 第一彈。' },
+    { title: 'Unspecial', youtubeId: 'facbcD1b2B4', date: '2026.11.30', kind: '正規四輯主打 M/V', note: '第四張正規專輯《Unspecial》同名 R&B 主打歌。' }
   ],
 
   variety: [
@@ -107,6 +108,7 @@ export default {
     { date: '2023.11.27', title: 'To. X', type: '迷你五輯', note: '主打〈To. X〉', youtubeId: '5_n6t9G2TUQ' },
     { date: '2024.11.18', title: 'Letter To Myself', type: '迷你六輯', note: '主打〈Letter To Myself〉', youtubeId: 'wqN1vLPX-no' },
     { date: '2025.12.01', title: 'Panorama : The Best of TAEYEON', type: '精選輯', note: '新歌〈인사 (Panorama)〉', youtubeId: 'xGhaNqnjgr4' },
-    { date: '2026.06.29', title: '만찬가 (晩餐歌)', type: '翻唱單曲', note: 'tuki.〈晚餐歌〉韓文版（J-POP REMAKE Vol.1），發行當天就進 Melon TOP 100', youtubeId: 'VVO05mYGFY8' }
+    { date: '2026.06.29', title: '만찬가 (晩餐歌)', type: '翻唱單曲', note: 'tuki.〈晚餐歌〉韓文版（J-POP REMAKE Vol.1），發行當天就進 Melon TOP 100', youtubeId: 'VVO05mYGFY8' },
+    { date: '2026.11.30', title: 'Unspecial', type: '正規四輯', note: '收錄 12 首歌，主打〈Unspecial〉', youtubeId: 'facbcD1b2B4' }
   ]
 };
