@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         NOL 國際版預選小幫手
 // @namespace    https://github.com/frank790626/kpop
-// @version      1.0.0
+// @version      1.1.0
 // @description  在 NOL (world.nol.com，原 Interpark Global) 商品頁預先選好日期、場次，開賣時自動點「Book Now / 예매하기」；進入訂票視窗後依你輸入的座位等級／區域名稱自動點選。驗證碼、選位與付款仍由你自己操作。
 // @match        https://world.nol.com/*
 // @match        https://*.nol.com/*
@@ -22,19 +22,24 @@
   'use strict';
 
   // ---------- 設定 ----------
-  // 網址 hash 可覆寫：#date=20&time=19:00&zone=VIP,R&qty=2
-  const DEFAULTS = { enabled: true, url: '', date: '', time: '', zones: '', qty: 1 };
+  // 網址 hash 可覆寫：#date=20&time=19:00&zone=VIP,R&qty=2&refresh=15
+  const DEFAULTS = { enabled: true, url: '', date: '', time: '', zones: '', qty: 1, refresh: false, interval: 10 };
   const load = () => ({ ...DEFAULTS, ...JSON.parse(GM_getValue('nol-cfg', '{}')) });
   const save = (c) => GM_setValue('nol-cfg', JSON.stringify(c));
 
   const cfg = load();
   const hash = new URLSearchParams(location.hash.slice(1));
   let fromHash = false;
-  for (const k of ['date', 'time', 'zone', 'qty']) {
+  for (const k of ['date', 'time', 'zone', 'qty', 'refresh']) {
     if (!hash.has(k)) continue;
     fromHash = true;
     if (k === 'zone') cfg.zones = hash.get(k);
     else if (k === 'qty') cfg.qty = Math.max(1, parseInt(hash.get(k), 10) || 1);
+    else if (k === 'refresh') {
+      const sec = parseInt(hash.get(k), 10);
+      cfg.refresh = sec > 0;
+      if (sec > 0) cfg.interval = sec;
+    }
     else cfg[k] = hash.get(k);
   }
   if (fromHash) save(cfg);
@@ -109,12 +114,14 @@
     const btn = findByText((t) => BOOK.test(t))[0];
     if (!btn) return false;
     btn.click();
+    alertFound('Book Now 開放了！');
     setStatus('已點擊：' + btn.textContent.trim() + '（若被擋彈出視窗，請允許 nol.com 的彈出視窗）');
     return true;
   }
 
   // ---------- 訂票視窗：座位等級／區域 ----------
   let zonePicked = false;
+  let sawSoldOutZone = false; // 看得到想要的區，但目前售完 → 值得重新整理
 
   function pickZone() {
     const keys = zoneKeys();
@@ -124,7 +131,9 @@
       const k = norm(key);
       const hits = cands.filter((el) => {
         const t = norm(el.textContent);
-        return t.includes(k) && !SOLD_OUT.test(t);
+        if (!t.includes(k)) return false;
+        if (SOLD_OUT.test(t)) { sawSoldOutZone = true; return false; }
+        return true;
       });
       // 最內層、且開頭就是關鍵字的優先
       const inner = hits.filter((el) => !hits.some((o) => o !== el && el.contains(o)));
@@ -136,6 +145,7 @@
         el.style.outline = '3px solid #ff2d7a';
         zonePicked = true;
         setStatus('已選區域：' + key + '，請自己點座位、輸入驗證碼');
+        alertFound('找到票了：' + key);
         return;
       }
     }
@@ -161,6 +171,55 @@
     if (plus) { plus.click(); plusClicks++; }
   }
 
+  // ---------- 自動重新整理找票 ----------
+  // 最短 5 秒，避免對售票網站造成負擔、也避免帳號被判定異常。
+  const MIN_INTERVAL = 5;
+  const interval = () => Math.max(MIN_INTERVAL, cfg.interval | 0) * 1000;
+  const loadedAt = Date.now();
+  let found = false;
+
+  function alertFound(msg) {
+    if (found) return;
+    found = true;
+    document.title = '🎫 ' + msg;
+    try {
+      const ctx = new AudioContext();
+      [0, 0.25, 0.5].forEach((t) => {
+        const o = ctx.createOscillator();
+        o.frequency.value = 880;
+        o.connect(ctx.destination);
+        o.start(ctx.currentTime + t);
+        o.stop(ctx.currentTime + t + 0.15);
+      });
+    } catch { /* 沒聲音就算了 */ }
+    try {
+      if (Notification.permission === 'granted') new Notification('NOL 預選小幫手', { body: msg });
+    } catch { /* 不支援通知 */ }
+  }
+
+  const REFRESH_BTN = /^(새로고침|좌석새로고침|REFRESH|重新整理|刷新)$/;
+
+  // 只在「確定還沒買到」的情況重新整理：
+  // 商品頁 Book Now 還不能按，或訂票視窗裡看得到想要的區但都售完。
+  function maybeRefresh(waiting) {
+    if (!cfg.refresh || found || !waiting) return;
+    const left = Math.ceil((loadedAt + interval() - Date.now()) / 1000);
+    if (left > 0) {
+      setStatus(`沒有票，${left} 秒後重新整理…`);
+      return;
+    }
+    // 訂票視窗通常有自己的「重新整理座位」按鈕，用它比整頁 reload 安全（不會掉出訂票流程）
+    const btn = findByText((t) => REFRESH_BTN.test(t))[0];
+    if (btn && !onProductPage()) {
+      btn.click();
+      refreshClickedAt = Date.now();
+      sawSoldOutZone = false;
+    } else {
+      location.reload();
+    }
+  }
+  let refreshClickedAt = 0;
+
   // ---------- 主迴圈 ----------
   const onProductPage = () => /\/ticket\/products\/\d+/.test(location.pathname);
 
@@ -179,9 +238,12 @@
         step.book = clickBook();
         if (!step.book) setStatus('等待「Book Now」開放…');
       }
+      maybeRefresh(!step.book);
     } else {
       pickZone();
       if (zonePicked) setQty();
+      // 按了網站的重新整理按鈕後，等一個間隔再判斷
+      if (Date.now() - refreshClickedAt > interval()) maybeRefresh(!zonePicked && sawSoldOutZone);
     }
   }
   setInterval(tick, 300);
@@ -224,6 +286,10 @@
     <textarea id="nolh-zones" placeholder="例：VIP, R, Floor A"></textarea>
     <label>張數</label>
     <input id="nolh-qty" type="number" min="1" max="4">
+    <div class="two" style="align-items:flex-end">
+      <div><label><input type="checkbox" id="nolh-refresh" style="width:auto"> 沒票自動重新整理</label></div>
+      <div><label>每幾秒（最少 5）</label><input id="nolh-interval" type="number" min="5"></div>
+    </div>
     <div class="row"><button id="nolh-save">儲存</button><button id="nolh-go" class="ghost">儲存並前往</button></div>
     <div id="nolh-status">待命中</div>`;
   document.body.appendChild(box);
@@ -235,6 +301,8 @@
   $('nolh-time').value = cfg.time;
   $('nolh-zones').value = cfg.zones;
   $('nolh-qty').value = cfg.qty;
+  $('nolh-refresh').checked = cfg.refresh;
+  $('nolh-interval').value = cfg.interval;
 
   const read = () => {
     cfg.enabled = $('nolh-on').checked;
@@ -243,6 +311,10 @@
     cfg.time = $('nolh-time').value.trim();
     cfg.zones = $('nolh-zones').value;
     cfg.qty = Math.max(1, parseInt($('nolh-qty').value, 10) || 1);
+    cfg.refresh = $('nolh-refresh').checked;
+    cfg.interval = Math.max(MIN_INTERVAL, parseInt($('nolh-interval').value, 10) || 10);
+    $('nolh-interval').value = cfg.interval;
+    if (cfg.refresh && window.Notification && Notification.permission === 'default') Notification.requestPermission();
     save(cfg);
     lastUrl = '';
   };
