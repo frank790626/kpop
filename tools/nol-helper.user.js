@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         NOL 國際版預選小幫手
 // @namespace    https://github.com/frank790626/kpop
-// @version      1.1.0
-// @description  在 NOL (world.nol.com，原 Interpark Global) 商品頁預先選好日期、場次，開賣時自動點「Book Now / 예매하기」；進入訂票視窗後依你輸入的座位等級／區域名稱自動點選。驗證碼、選位與付款仍由你自己操作。
+// @version      1.1.1
+// @description  在 NOL (world.nol.com，原 Interpark Global) 商品頁預先選好日期、場次，開賣時自動點「Buy Now / Book Now / 예매하기」；進入訂票視窗後依你輸入的座位等級／區域名稱自動點選。驗證碼、選位與付款仍由你自己操作。
 // @match        https://world.nol.com/*
 // @match        https://*.nol.com/*
 // @match        https://*.interpark.com/*
@@ -82,8 +82,8 @@
     }
   };
 
-  // ---------- 商品頁：日期 → 場次 → Book Now ----------
-  const BOOK = /^(BOOKNOW|BOOK|BOOKING|예매하기|예매|立即預訂|預訂|立即购买|立即購買|購票)$/;
+  // ---------- 商品頁：日期 → 場次 → Buy Now ----------
+  const BOOK = /^(BUYNOW|BUY|BUYTICKETS?|BOOKNOW|BOOK|BOOKING|구매하기|바로구매|예매하기|예매|立即預訂|預訂|立即购买|立即購買|購票)$/;
 
   let step = { date: false, time: false, book: false };
   let lastUrl = '';
@@ -114,7 +114,7 @@
     const btn = findByText((t) => BOOK.test(t))[0];
     if (!btn) return false;
     btn.click();
-    alertFound('Book Now 開放了！');
+    alertFound(btn.textContent.trim() + ' 開放了！');
     setStatus('已點擊：' + btn.textContent.trim() + '（若被擋彈出視窗，請允許 nol.com 的彈出視窗）');
     return true;
   }
@@ -200,7 +200,7 @@
   const REFRESH_BTN = /^(새로고침|좌석새로고침|REFRESH|重新整理|刷新)$/;
 
   // 只在「確定還沒買到」的情況重新整理：
-  // 商品頁 Book Now 還不能按，或訂票視窗裡看得到想要的區但都售完。
+  // 商品頁 Buy Now 還不能按，或訂票視窗裡看得到想要的區但都售完。
   function maybeRefresh(waiting) {
     if (!cfg.refresh || found || !waiting) return;
     const left = Math.ceil((loadedAt + interval() - Date.now()) / 1000);
@@ -236,7 +236,7 @@
       else if (!step.time) step.time = pickTime();
       else if (!step.book) {
         step.book = clickBook();
-        if (!step.book) setStatus('等待「Book Now」開放…');
+        if (!step.book) setStatus('等待「Buy Now」開放…');
       }
       maybeRefresh(!step.book);
     } else {
