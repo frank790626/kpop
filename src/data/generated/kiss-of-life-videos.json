@@ -1,17 +1,7 @@
 {
   "groupId": "kiss-of-life",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-11",
   "videos": [
-    {
-      "title": "s TIME!!!!! 키오프표 크리스마스 캐롤의 때가 왔다. |",
-      "youtubeId": "lvZuWjNO2aE",
-      "date": "2026.12.02",
-      "kind": "M/V",
-      "badge": "",
-      "note": "",
-      "noEmbed": false,
-      "show": "KISS OF LIFE"
-    },
     {
       "title": "Sticky",
       "youtubeId": "IajeQM00yfE",
@@ -92,6 +82,15 @@
       "date": "2023.07.05",
       "kind": "出道主打 M/V",
       "note": "出道同名迷你一輯主打歌。",
+      "noEmbed": false,
+      "show": "KISS OF LIFE"
+    },
+    {
+      "title": "Sugarcoat (NATTY Solo)",
+      "youtubeId": "NaIRQ5v0914",
+      "date": "2023.06.18",
+      "kind": "成員個人單曲 M/V",
+      "note": "NATTY 個人 R&B 代表作，出道前即引發高度討論。",
       "noEmbed": false,
       "show": "KISS OF LIFE"
     }
