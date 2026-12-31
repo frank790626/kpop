@@ -117,32 +117,60 @@ export default {
 
   variety: [
     {
+      title: '「媽媽說要和成員們分著吃…」充滿愛心便當的 ILLIT 宿舍冰箱公開',
+      youtubeId: '-b3fjFxW54Q',
+      show: '냉장고를 부탁해',
+      date: '2026.12.20',
+      note: 'JTBC 播出，元熙＆慜柱出演'
+    },
+    {
+      title: '這就是 20 歲的氣魄？！從梨子燒酒到鮭魚蛋糕暴風吸入的元熙吃播',
+      youtubeId: '0DY1uuPcoBQ',
+      show: '냉장고를 부탁해',
+      date: '2026.12.29',
+      note: 'JTBC《拜託了冰箱》元熙吃播精華'
+    },
+    {
+      title: '習慣性親切有罪還是無罪？由 ILLIT 親自開庭審判',
+      youtubeId: 'mppuYf1w_lk',
+      show: '썸죄도시 EP.02',
+      date: '2026.11.14',
+      note: 'TEO × BELIFT LAB 合作企劃（〈체포하겠어〉回歸特輯）'
+    },
+    {
+      title: '帶著〈체포하겠어〉回歸的驚六經歷職！元熙活躍片段合輯',
+      youtubeId: 'HVCngzVJaHk',
+      show: '놀라운 토요일',
+      date: '2026.11.02',
+      note: 'tvN《驚人的星期六》精華'
+    },
+    {
+      title: '以〈It’s Me〉撕裂舞台也撕裂《鄰家明星 K4》的 ILLIT',
+      youtubeId: '5D-RLxO0kyc',
+      show: '동네스타K4',
+      date: '2026.05.22',
+      note: '迷你四輯《Mamihlapinatapai》回歸出演'
+    },
+    {
+      title: '「要健健康康喔女兒們～」充滿愛的 ILLIT 大家庭',
+      youtubeId: 'kM_0UZd4ntw',
+      show: '아이돌 인간극장',
+      date: '2026.05.09',
+      note: '沒有劇本的真實紀錄型綜藝（〈It’s Me〉時期）'
+    },
+    {
+      title: '「不喜歡我們就殺進去！」元熙＆玧我的張度練最愛爭奪戰',
+      youtubeId: 'FxY8WeRzoMQ',
+      show: '살롱드립 EP.138',
+      date: '2026.05.05',
+      note: '張度練主持，元熙＆玧我出演'
+    },
+    {
       title: '〈Magnetic〉＋〈Lucky Girl Syndrome〉舞台',
       youtubeId: 'MBCEOQK5Ass',
       show: '아는 형님 435회',
       date: '2024.05.25',
-      note: 'JTBC 아는 형님 出演'
-    },
-    {
-      title: '從〈Magnetic〉到翻唱，表演合輯',
-      youtubeId: 'R9J-aFEVrn0',
-      show: '아는 형님',
-      date: '2024.05.25',
-      note: '아형 하이라이트'
-    },
-    {
-      title: '「留言全在意的話我會垮掉」前輩們的真心建議',
-      youtubeId: 'ypjwl88a198',
-      show: '아는 형님',
-      date: '2024.05.25',
-      note: '出道不久的煩惱與前輩建議'
-    },
-    {
-      title: '新人 ILLIT 藏起來的煩惱，Super Junior 的現實建議',
-      youtubeId: 'ii9Qsf3PBDk',
-      show: '아는 형님',
-      date: '2024.05.25',
-      note: '아형 하이라이트'
+      note: 'JTBC 아는 형님 出道期出演'
     }
   ],
 
