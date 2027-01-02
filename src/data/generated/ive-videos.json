@@ -1,7 +1,17 @@
 {
   "groupId": "ive",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2027-01-02",
   "videos": [
+    {
+      "title": "Only One",
+      "youtubeId": "xRJx8hF-knQ",
+      "date": "2027.01.01",
+      "kind": "Performance Video",
+      "badge": "",
+      "note": "",
+      "noEmbed": false,
+      "show": "IVE"
+    },
     {
       "title": "LOVE DIVE",
       "youtubeId": "Y8JFxS1HlDo",
